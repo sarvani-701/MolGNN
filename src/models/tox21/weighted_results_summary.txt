@@ -1,0 +1,34 @@
+MolGNN - Weighted Tox21 GCN
+
+Model:
+Class-weighted Graph Convolutional Network
+
+Dataset:
+Tox21
+
+Split:
+Scaffold-based
+
+Training:
+Epochs: 30
+Optimizer: Adam
+Learning rate: 0.001
+Batch size: 32
+
+Test Results:
+Mean ROC-AUC: 0.6829
+Mean Average Precision: 0.2154
+
+Original GCN:
+Mean ROC-AUC: 0.6765
+Mean Average Precision: 0.2101
+
+Improvement:
+ROC-AUC: +0.0064
+Average Precision: +0.0053
+
+Best ROC-AUC:
+NR-AR-LBD: 0.8099
+
+Notable improvement:
+NR-PPAR-gamma: 0.5794 to 0.6408

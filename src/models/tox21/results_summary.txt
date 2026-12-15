@@ -1,0 +1,42 @@
+
+TOX21 MODEL COMPARISON
+
+1. GCN (Baseline)
+Mean ROC-AUC: 0.6765
+Mean AP: 0.2101
+
+2. GCN (Weighted)
+Mean ROC-AUC: 0.6829
+Mean AP: 0.2154
+
+3. GAT
+Best Validation Loss: 1.4307
+Best Checkpoint: Epoch 14
+Training Stopped: Epoch 21
+Mean ROC-AUC: 0.6940
+Mean AP: 0.2281
+
+4. GIN
+Best Validation Loss: 1.4411
+Best Checkpoint: Epoch 27
+Training Stopped: Epoch 34
+Mean ROC-AUC: 0.6900
+Mean AP: 0.2202
+
+
+FINAL COMPARISON
+
+Best Overall Model: GAT
+
+GAT achieved the highest mean ROC-AUC
+and mean Average Precision.
+
+GIN ranked second, followed by weighted GCN
+and baseline GCN.
+
+GIN performed better than both GCN versions
+but did not outperform GAT overall.
+
+Further experiments using different random
+seeds are needed to assess the consistency
+of these results.

@@ -1,0 +1,9 @@
+SMILES,Compound IDs,Difference
+C2c1ccccc1N(CCF)C(=O)c3ccccc23,"RTI 20, RTI 7",1.2640000000000002
+CC12CCC(CC1)C(C)(C)O2,"1,8-Cineole, eucalyptol",0.10000000000000009
+CCN(CC)c1c(cc(c(N)c1N(=O)=O)C(F)(F)F)N(=O)=O,"Dinitramine, Nitramine",1.9089999999999998
+CCOC(=O)c1ccc(N)cc1,"Benzocaine, Ethyl-p-aminobenzoate",0.516
+CN(C)C(=O)Nc1cccc(c1)C(F)(F)F,"Fluometuron, Fluorometuron",0.11000000000000032
+ClC4=C(Cl)C5(Cl)C3C1CC(C2OC12)C3C4(Cl)C5(Cl)Cl,"Dieldrin, Endrin",0.11000000000000032
+OCC(O)C(O)C(O)C(O)CO,"mannitol, Sorbitol",1.03
+OCC1OC(OC2C(O)C(O)C(O)OC2CO)C(O)C(O)C1O,"Lactose, Maltose",0.602

@@ -1,0 +1,37 @@
+
+ESOL MODEL COMPARISON
+
+1. GCN (Early Stopping)
+Best Validation Loss: 3.8422
+MAE: 1.4898
+RMSE: 1.8322
+R2: 0.1522
+
+2. GAT (Early Stopping)
+Best Validation Loss: 1.8373
+Best Checkpoint: Epoch 83
+Training Stopped: Epoch 90
+MAE: 1.0273
+RMSE: 1.2876
+R2: 0.5813
+
+3. GIN (Early Stopping)
+Best Validation Loss: 2.2583
+Best Checkpoint: Epoch 41
+Training Stopped: Epoch 48
+MAE: 1.1049
+RMSE: 1.4250
+R2: 0.4872
+
+FINAL COMPARISON
+
+Best Model: GAT
+
+GAT achieved the lowest MAE and RMSE
+and the highest R2 on the test set.
+
+GIN ranked second, while GCN ranked third.
+
+Further repeated experiments with different
+random seeds are needed to establish
+the consistency of these results.

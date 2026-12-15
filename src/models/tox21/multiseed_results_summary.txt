@@ -1,0 +1,60 @@
+
+TOX21 GAT V1 - THREE-SEED EVALUATION
+=====================================
+
+Model Architecture:
+- 2 GATConv layers
+- Hidden dimension: 64
+- Attention heads: 4
+- Output tasks: 12
+- Scaffold-based train/validation/test split
+
+Training Configuration:
+- Optimizer: Adam
+- Learning rate: 0.001
+- Weight decay: 0.00001
+- Maximum epochs: 200
+- Early stopping patience: 15
+- Batch size: 32
+
+Random Seed Results:
+--------------------
+
+Seed 42:
+Mean ROC-AUC: 0.6900
+Mean AP: 0.2259
+
+Seed 123:
+Mean ROC-AUC: 0.6655
+Mean AP: 0.2100
+
+Seed 2025:
+Mean ROC-AUC: 0.6830
+Mean AP: 0.2133
+
+Three-Seed Summary:
+-------------------
+
+Mean ROC-AUC: 0.6795
+Standard Deviation: 0.0126
+
+Mean Average Precision: 0.2164
+Standard Deviation: 0.0084
+
+Conclusion:
+-----------
+
+The GAT model was evaluated using three different
+random seeds on the same scaffold-based test split.
+
+The average ROC-AUC was 0.6795 +/- 0.0126.
+The average AP was 0.2164 +/- 0.0084.
+
+Seed 42 achieved the highest performance.
+
+The results show some variation across random seeds.
+Further experiments using different scaffold splits
+may provide additional evidence of generalization.
+
+These are computational predictions and do not
+establish experimental toxicity outcomes.
